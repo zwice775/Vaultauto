@@ -39,7 +39,7 @@ public class VaultAutoClient implements ClientModInitializer {
             BlockEntity be = client.world.getBlockEntity(pos);
             if (!(be instanceof VaultBlockEntity vault)) return;
 
-            ItemStack shown = vault.getClientData().getDisplayItem();
+            ItemStack shown = vault.getSharedData().getDisplayItem();
             if (!shown.isOf(Items.HEAVY_CORE)) return;
 
             int slot = -1;
