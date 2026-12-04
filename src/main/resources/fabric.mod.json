@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "vaultauto",
+  "version": "${version}",
+  "name": "Vault Auto Open",
+  "description": "Vault uzerinde Agir Cekirdek gorununce anahtarla otomatik acar.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.vaultauto.VaultAutoClient"] },
+  "depends": { "fabricloader": "*", "minecraft": "~1.21.11", "fabric-api": "*" }
+}
